@@ -1,0 +1,5 @@
+# Python package requirements for OctoFit Tracker App
+flask
+requests
+numpy
+pandas
